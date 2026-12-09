@@ -1,8 +1,8 @@
 {
   "detector": "venue_date",
-  "movie": "Dune: Part Three (IMAX 2D)",
-  "requested_date": "20261221",
+  "movie": "Ramayana (IMAX 3D) - TEST",
+  "requested_date": "20261210",
   "venue_code": "PMCJ",
   "venue_label": "PVR: Pacific Mall, Jaipur",
-  "url_template": "https://in.bookmyshow.com/movies/jaipur/dune-part-three-imax-2d-jaipur/buytickets/et00526290/{date}"
+  "url_template": "https://in.bookmyshow.com/movies/jaipur/ramayana-imax-3dhindi/buytickets/ET00523158/{date}"
 }
